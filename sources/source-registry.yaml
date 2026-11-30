@@ -1929,7 +1929,7 @@ sources:
     accessed_at: '2026-10-29'
     scope: Violet lore, weapon name, four bound ability descriptions/upgrades, and related English labels; localized text is not independent runtime verification.
   - id: github.deadlock-data.gameplay.5b2911aa55e6
-    title: Violet same-date configuration recheck - client 6793
+    title: Client 6793 recheck for Violet and pre-release Nurse baseline
     url: https://github.com/deadlock-wiki/deadlock-data/tree/5b2911aa55e686d63be8e5d000a0c35a567d0369/data/json
     version_url: https://github.com/deadlock-wiki/deadlock-data/blob/5b2911aa55e686d63be8e5d000a0c35a567d0369/data/version.txt
     commit: 5b2911aa55e686d63be8e5d000a0c35a567d0369
@@ -1937,8 +1937,8 @@ sources:
     server_version: 6793
     source_revision: 11140748
     version_datetime: "2026-10-16T16:05:45"
-    accessed_at: '2026-10-29'
-    scope: "Same-date client-6793 recheck; all 13 selected JSON datasets are byte-identical to client 6790, and only version.txt differs. No later Violet value is inferred."
+    accessed_at: '2026-11-03'
+    scope: "Client 6793 is a same-date Violet recheck: all 13 selected JSON datasets are byte-identical to client 6790 and only version.txt differs. It is also Nurse Harrow's reviewed pre-release baseline; Nurse remains a selectable but incomplete placeholder with null Type and empty BoundAbilities. This source does not establish Nurse's availability or released values."
     ability_cards_sha256: f10a61098b97acaa5d1bde45bf49fbcc0dc69dca275c8551d6935fdf39e52ae2
     ability_data_sha256: 3cef3a1ff0b38266b73f704351fb8ac759c04d14cfcef0db5af846323cdc5d16
     convars_sha256: 7128b85eba4864cb74e5c834f041df86f243ad5c0703bba306e85cbb199052f1
@@ -1964,3 +1964,246 @@ sources:
     api_url: https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1422450&count=100&maxlength=0
     api_response_sha256: 8f0954866c0d5e1e655894cb6a182f4381e2281b7c278c750d573f454f647734
     scope: Official announcement confirming Violet is available in-game, naming her four abilities, and scheduling Nurse Harrow for October 20; not a complete mechanical specification.
+  - id: github.deadlock-data.gameplay.1bf84519057d
+    title: "Nurse Harrow source checkpoint - client 6794"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/1bf84519057df1bc990d32deddb69b7ee2bb0d7b/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/1bf84519057df1bc990d32deddb69b7ee2bb0d7b/data/version.txt
+    commit: 1bf84519057df1bc990d32deddb69b7ee2bb0d7b
+    client_version: 6794
+    server_version: 6794
+    source_revision: 11142408
+    version_datetime: "2026-10-17T13:55:49"
+    accessed_at: '2026-11-03'
+    scope: "Pre-release Nurse placeholder unchanged from client 6793; the only selected JSON change from that checkpoint is generic-data StreetBrawl. Not Nurse release configuration."
+    version_file_sha256: 25f16d2c1c8a5c06423be7493634f8ffa0d0a1d52b295c2bab6b9b822b155a8d
+    hero_data_sha256: a7ad7c36939746db262e0c01b110f9c1b8f548969a57d54e5740fe279dc52801
+    ability_data_sha256: 3cef3a1ff0b38266b73f704351fb8ac759c04d14cfcef0db5af846323cdc5d16
+    ability_cards_sha256: f10a61098b97acaa5d1bde45bf49fbcc0dc69dca275c8551d6935fdf39e52ae2
+    npc_data_sha256: 6b503cd37758691a8cc13ce97031752d3ea8f3692cae39b999f45f60539be380
+    english_sha256: 56438c8c2a2894d7a3106cae8dbc2a2a36d284502511f84b5b62cfa40d45abf2
+    item_data_sha256: 82b69796ba6188ba3980681fd91d36f3f2d73867f4c26cb0e31f8b3beac68aad
+    item_cards_sha256: 8f6fea1def39c3f7321f61c89b4fecf2aa7c7886f45cebf43a1edfe9de89b920
+    convars_sha256: 7128b85eba4864cb74e5c834f041df86f243ad5c0703bba306e85cbb199052f1
+    street_brawl_data_sha256: 00501440d23c5deb860c2a0eb79e1f6e1608ac260aec1913f93c86c7da0dc798
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 1a510bdc004b2ed5b3a17e9c74e8808b711b74a2031f7624d399d8771dbdda93
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.d0daefbd8aa9
+    title: "Nurse Harrow source checkpoint - client 6795"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/d0daefbd8aa90ee9e7ac2a1d3f07b6adacce36cf/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/d0daefbd8aa90ee9e7ac2a1d3f07b6adacce36cf/data/version.txt
+    commit: d0daefbd8aa90ee9e7ac2a1d3f07b6adacce36cf
+    client_version: 6795
+    server_version: 6795
+    source_revision: 11142839
+    version_datetime: "2026-10-17T20:53:46"
+    accessed_at: '2026-11-03'
+    scope: "Nurse placeholder unchanged; all 13 selected JSON datasets are byte-identical to client 6794 and only version.txt differs. Not Nurse release configuration."
+    version_file_sha256: 92e4f6756bc85e744a07fcb9964a7feaeb803aba7ad191409d94557037c92c7c
+    hero_data_sha256: a7ad7c36939746db262e0c01b110f9c1b8f548969a57d54e5740fe279dc52801
+    ability_data_sha256: 3cef3a1ff0b38266b73f704351fb8ac759c04d14cfcef0db5af846323cdc5d16
+    ability_cards_sha256: f10a61098b97acaa5d1bde45bf49fbcc0dc69dca275c8551d6935fdf39e52ae2
+    npc_data_sha256: 6b503cd37758691a8cc13ce97031752d3ea8f3692cae39b999f45f60539be380
+    english_sha256: 56438c8c2a2894d7a3106cae8dbc2a2a36d284502511f84b5b62cfa40d45abf2
+    item_data_sha256: 82b69796ba6188ba3980681fd91d36f3f2d73867f4c26cb0e31f8b3beac68aad
+    item_cards_sha256: 8f6fea1def39c3f7321f61c89b4fecf2aa7c7886f45cebf43a1edfe9de89b920
+    convars_sha256: 7128b85eba4864cb74e5c834f041df86f243ad5c0703bba306e85cbb199052f1
+    street_brawl_data_sha256: 00501440d23c5deb860c2a0eb79e1f6e1608ac260aec1913f93c86c7da0dc798
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 1a510bdc004b2ed5b3a17e9c74e8808b711b74a2031f7624d399d8771dbdda93
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.7ae7edbd88b0
+    title: "Nurse Harrow source checkpoint - client 6796"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/7ae7edbd88b03546ea16d1e16ea0e3dfbe307206/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/7ae7edbd88b03546ea16d1e16ea0e3dfbe307206/data/version.txt
+    commit: 7ae7edbd88b03546ea16d1e16ea0e3dfbe307206
+    client_version: 6796
+    server_version: 6796
+    source_revision: 11144960
+    version_datetime: "2026-10-19T11:58:27"
+    accessed_at: '2026-11-03'
+    scope: "Nurse placeholder unchanged; the selected JSON delta from client 6795 is limited to an unrelated Violet English-description change. Not Nurse release configuration."
+    version_file_sha256: 0aba11f27959f29bb2d7c830017c01cf5ea967cf632da4c7b7d09c2d9b5ed053
+    hero_data_sha256: a7ad7c36939746db262e0c01b110f9c1b8f548969a57d54e5740fe279dc52801
+    ability_data_sha256: 3cef3a1ff0b38266b73f704351fb8ac759c04d14cfcef0db5af846323cdc5d16
+    ability_cards_sha256: f10a61098b97acaa5d1bde45bf49fbcc0dc69dca275c8551d6935fdf39e52ae2
+    npc_data_sha256: 6b503cd37758691a8cc13ce97031752d3ea8f3692cae39b999f45f60539be380
+    english_sha256: 194685c539ccf40d5fc3030a79e8a62a35abf0d5ba5a08a024855787af314589
+    item_data_sha256: 82b69796ba6188ba3980681fd91d36f3f2d73867f4c26cb0e31f8b3beac68aad
+    item_cards_sha256: 8f6fea1def39c3f7321f61c89b4fecf2aa7c7886f45cebf43a1edfe9de89b920
+    convars_sha256: 7128b85eba4864cb74e5c834f041df86f243ad5c0703bba306e85cbb199052f1
+    street_brawl_data_sha256: 00501440d23c5deb860c2a0eb79e1f6e1608ac260aec1913f93c86c7da0dc798
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 1a510bdc004b2ed5b3a17e9c74e8808b711b74a2031f7624d399d8771dbdda93
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.8788b74b81cf
+    title: "Nurse Harrow source checkpoint - client 6801"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/8788b74b81cf42ead8564cda307465f7a96a243b/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/8788b74b81cf42ead8564cda307465f7a96a243b/data/version.txt
+    commit: 8788b74b81cf42ead8564cda307465f7a96a243b
+    client_version: 6801
+    server_version: 6801
+    source_revision: 11151951
+    version_datetime: "2026-10-20T13:53:46"
+    accessed_at: '2026-11-03'
+    scope: "First reviewed complete Nurse configuration after Valve's October 20 availability announcement; source commit follows the Steam post by 9 minutes 18 seconds. VersionTime has no declared timezone. Not an exact launch-day or runtime test."
+    version_file_sha256: a3fbc994db16feeb259b9a69ac74593616a5805aec2b11438ee289df110d291a
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: aa83af050df645bacea5f8fb8c88468442fa2217f4347a9c4e139152bb603a4f
+    item_data_sha256: b0a00e7d562bc649b504726c4d8296b146ea2a96d957eeadda2508774a5d7aba
+    item_cards_sha256: fc018b6d370d5003e9c8c9b497227a35483b2365378ebffddb9602fa2747614b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.10114d540dcb
+    title: "Nurse Harrow source checkpoint - client 6802"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/10114d540dcb01ed6839f735af08b67548fcec48/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/10114d540dcb01ed6839f735af08b67548fcec48/data/version.txt
+    commit: 10114d540dcb01ed6839f735af08b67548fcec48
+    client_version: 6802
+    server_version: 6802
+    source_revision: 11152469
+    version_datetime: "2026-10-20T14:57:32"
+    accessed_at: '2026-11-03'
+    scope: "Same-day follow-up; all 13 selected JSON datasets are byte-identical to client 6801 and only version.txt differs. No Nurse value changes."
+    version_file_sha256: 5e1b47353d61b85889743b3dc5d72524c18ff9c7ab82c8ab1e871abae973a2a3
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: aa83af050df645bacea5f8fb8c88468442fa2217f4347a9c4e139152bb603a4f
+    item_data_sha256: b0a00e7d562bc649b504726c4d8296b146ea2a96d957eeadda2508774a5d7aba
+    item_cards_sha256: fc018b6d370d5003e9c8c9b497227a35483b2365378ebffddb9602fa2747614b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.6fbbce438e61
+    title: "Nurse Harrow source checkpoint - client 6803"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/6fbbce438e612ef1aeda0ec9936f3aba7632762f/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/6fbbce438e612ef1aeda0ec9936f3aba7632762f/data/version.txt
+    commit: 6fbbce438e612ef1aeda0ec9936f3aba7632762f
+    client_version: 6803
+    server_version: 6803
+    source_revision: 11152476
+    version_datetime: "2026-10-20T15:22:44"
+    accessed_at: '2026-11-03'
+    scope: "Same-day follow-up; all 13 selected JSON datasets are byte-identical to client 6801 and only version.txt differs. No Nurse value changes."
+    version_file_sha256: a9345714edf1d3b3e20ee378aada2457fa81461efe74aa08a32638e37fce0356
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: aa83af050df645bacea5f8fb8c88468442fa2217f4347a9c4e139152bb603a4f
+    item_data_sha256: b0a00e7d562bc649b504726c4d8296b146ea2a96d957eeadda2508774a5d7aba
+    item_cards_sha256: fc018b6d370d5003e9c8c9b497227a35483b2365378ebffddb9602fa2747614b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.8d49c7a4d98a
+    title: "Nurse Harrow source checkpoint - client 6805"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/8d49c7a4d98ad3102ada2615b56ede18d92a83be/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/8d49c7a4d98ad3102ada2615b56ede18d92a83be/data/version.txt
+    commit: 8d49c7a4d98ad3102ada2615b56ede18d92a83be
+    client_version: 6805
+    server_version: 6805
+    source_revision: 11152727
+    version_datetime: "2026-10-20T15:46:55"
+    accessed_at: '2026-11-03'
+    scope: "Post-release comparison; selected JSON differences from client 6803 are limited to English localization and two unrelated item records/cards. Nurse-specific hero, ability, card, NPC, and English fields are unchanged."
+    version_file_sha256: 49010118edf78c96f853be16ba5b7ac8da088045670d50b3ba3e85a74448ee4a
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: 7846fee77ba2574b9aa9f121fe6e1b5adaafc8750c2d689b3116a0dac53751f5
+    item_data_sha256: d77950b4a004ed36d66da94ec9a06e9c9ab30d736b65e2c1659f3c6249d359f8
+    item_cards_sha256: 16c493b4d5815d26552b59e1ad8702fa156624a422c1f6eba9badcb0c6eed12b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.b71cd330d1a8
+    title: "Nurse Harrow source checkpoint - client 6806"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/b71cd330d1a85a0aac1e050f6c16cd3db4ffdf98/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/b71cd330d1a85a0aac1e050f6c16cd3db4ffdf98/data/version.txt
+    commit: b71cd330d1a85a0aac1e050f6c16cd3db4ffdf98
+    client_version: 6806
+    server_version: 6806
+    source_revision: 11153859
+    version_datetime: "2026-10-20T19:19:09"
+    accessed_at: '2026-11-03'
+    scope: "Same-day follow-up; all 13 selected JSON datasets are byte-identical to client 6805 and only version.txt differs. No Nurse value changes."
+    version_file_sha256: 5c8210883a41f53c81bf510d97aa2c0113804ec7ae093ca6630fe41d5eeb16f2
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: 7846fee77ba2574b9aa9f121fe6e1b5adaafc8750c2d689b3116a0dac53751f5
+    item_data_sha256: d77950b4a004ed36d66da94ec9a06e9c9ab30d736b65e2c1659f3c6249d359f8
+    item_cards_sha256: 16c493b4d5815d26552b59e1ad8702fa156624a422c1f6eba9badcb0c6eed12b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.gameplay.4956969a852d
+    title: "Nurse Harrow source checkpoint - client 6807"
+    url: https://github.com/deadlock-wiki/deadlock-data/tree/4956969a852dcb4010c019f2b3deee33c18c1c25/data/json
+    version_url: https://github.com/deadlock-wiki/deadlock-data/blob/4956969a852dcb4010c019f2b3deee33c18c1c25/data/version.txt
+    commit: 4956969a852dcb4010c019f2b3deee33c18c1c25
+    client_version: 6807
+    server_version: 6807
+    source_revision: 11154106
+    version_datetime: "2026-10-20T21:44:53"
+    accessed_at: '2026-11-03'
+    scope: "Latest reviewed same-day Nurse follow-up; all 13 selected JSON datasets are byte-identical to client 6805, and Nurse-specific data is unchanged through this checkpoint. Not an exact launch-day or runtime test."
+    version_file_sha256: fcbebd7e07e26e45e8e3af7ea009ec14952ae48e7e867e22292341bc210e1a03
+    hero_data_sha256: 522eb98c82cf5e726886cac7e47b98da1096227a5fef47c2b2c4c92d13911f1f
+    ability_data_sha256: 04c7be46ec78cd78263d19a2a26901564c1bb97c8aba8dedd9dfabb1d2b74964
+    ability_cards_sha256: fbb79f65dfd2c1c510532cfbf1dbe8e2568fb4b4f53608509fa13be5e035b5ae
+    npc_data_sha256: 930c0f6bcacdcf98a09cf9def0248a7e46dbc68861678b3d610f861b6b66aa00
+    english_sha256: 7846fee77ba2574b9aa9f121fe6e1b5adaafc8750c2d689b3116a0dac53751f5
+    item_data_sha256: d77950b4a004ed36d66da94ec9a06e9c9ab30d736b65e2c1659f3c6249d359f8
+    item_cards_sha256: 16c493b4d5815d26552b59e1ad8702fa156624a422c1f6eba9badcb0c6eed12b
+    convars_sha256: d823a80a46ab5d347c972383316d7efc80e5648a6488196f9fe89afe7b80ca54
+    street_brawl_data_sha256: 90fc49e07dcc6bdba0f6991d828f7d5f723d68e63f7d79dabeca085a64e233dc
+    generic_data_sha256: 347e847b71631988529401ba878bf93f32b2c9ec296c5c85d28b6499b9fef1a2
+    misc_data_sha256: 6c03711939e4ff43feed34cd2b243f9d1b2b25b63597170e8dda6e64f0e50f48
+    resource_lookup_sha256: 0d148a1e5c07a07726dd90a1143fcf2c658ca6381f9f66eec4e2b917e397739a
+    hero_meaningful_stats_sha256: a5d1d1a7b464a1357f3af4f56acd857638c304de878ea0fe887f09abb717fe34
+  - id: github.deadlock-data.english.8788b74b81cf
+    title: Client 6801 English localization for Nurse Harrow
+    url: https://raw.githubusercontent.com/deadlock-wiki/deadlock-data/8788b74b81cf42ead8564cda307465f7a96a243b/data/localizations/english.json
+    commit: 8788b74b81cf42ead8564cda307465f7a96a243b
+    sha256: aa83af050df645bacea5f8fb8c88468442fa2217f4347a9c4e139152bb603a4f
+    accessed_at: '2026-11-03'
+    scope: Nurse lore, weapon name, four bound ability descriptions and upgrades, and related English labels; localized text is not independent runtime verification.
+  - id: steam.news.nurse-harrow-release.1846651706696737
+    title: "Shh... This Won't Hurt a Bit."
+    url: https://store.steampowered.com/news/app/1422450/view/1846651706696737?l=english
+    news_gid: '1846651706696737'
+    published_at: '2026-10-20T20:59:53Z'
+    accessed_at: '2026-11-03'
+    contents_sha256: 46ca014b79d3466128eb6de9a84a542648f0aa9211cf8985eaead43d956e106a
+    hash_scope: UTF-8 Steam news API contents field, not rendered page HTML.
+    api_url: https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1422450&count=100&maxlength=0
+    api_response_sha256: 8f0954866c0d5e1e655894cb6a182f4381e2281b7c278c750d573f454f647734
+    scope: Official October 20 availability confirmation and four named abilities; not a complete numerical specification or runtime test.

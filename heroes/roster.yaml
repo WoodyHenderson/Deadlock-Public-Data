@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "snapshot_id": "deadlock-data-mixed-2026-10-16",
-  "current_as_of": "2026-10-16",
+  "snapshot_id": "deadlock-data-mixed-2026-10-20",
+  "current_as_of": "2026-10-20",
   "source": "github.deadlock-data.hero-data.fc4f540f12e0",
-  "source_scope_note": "Solomon uses client 6774 (October 9) as a dated configuration snapshot. Deadman Danny uses current post-update client 6785, while his first complete client-6782 post-release configuration remains a historical snapshot and is not an exact launch-day pin. Baba uses current client 6785 after the October 14 update, with her client-6759 October 6 release snapshot retained historically. Violet uses client 6790 as the first reviewed complete post-release candidate; client 6793 is a same-date identical JSON recheck, not an exact launch-day pin. Sinclair and Rat King use client 6753; the other 37 heroes retain client 6694. The top-level client/source fields describe that older baseline, not every entry. Release dates are separate from configuration dates.",
+  "source_scope_note": "Solomon uses client 6774 (October 9) as a dated configuration snapshot. Deadman Danny uses current post-update client 6785, while his first complete client-6782 post-release configuration remains a historical snapshot and is not an exact launch-day pin. Baba uses current client 6785 after the October 14 update, with her client-6759 October 6 release snapshot retained historically. Violet uses client 6790 as the first reviewed complete post-release candidate; client 6793 is a same-date identical JSON recheck, not an exact launch-day pin. Nurse Harrow uses client 6801 as the first reviewed complete post-release candidate, not an exact launch-day pin; her reviewed data is unchanged through client 6807. Sinclair and Rat King use client 6753; the other 37 heroes retain client 6694. The top-level client/source fields describe that older baseline, not every entry. Release dates are separate from configuration dates.",
   "selection_rule": "Dated public release evidence plus selectable, non-disabled configuration. Development flags are retained, but an explicit official release can override a conflicting InDevelopment flag. IsSelectable alone does not establish release; transformed states are not separate roster heroes.",
-  "hero_count": 43,
+  "hero_count": 44,
   "heroes": [
     {
       "id": "hero.abrams",
@@ -134,6 +134,18 @@
       "id": "hero.mo-and-krill",
       "name": "Mo & Krill",
       "internal_hero_key": "hero_krill"
+    },
+    {
+      "id": "hero.nurse-harrow",
+      "name": "Nurse Harrow",
+      "internal_hero_key": "hero_nurse",
+      "availability_as_of": "2026-10-20",
+      "hero_data_source": "github.deadlock-data.gameplay.8788b74b81cf",
+      "configuration_as_of": "2026-10-20",
+      "release_source": "steam.news.nurse-harrow-release.1846651706696737",
+      "configuration_client_version": 6801,
+      "same_day_followup_source": "github.deadlock-data.gameplay.4956969a852d",
+      "configuration_note": "First reviewed complete post-release candidate, not an exact launch-day pin; Nurse-specific data is unchanged in the reviewed client-6807 follow-up."
     },
     {
       "id": "hero.paige",
