@@ -1,0 +1,2003 @@
+{
+  "schema_version": 2,
+  "id": "hero.nurse-harrow",
+  "snapshot_id": "deadlock-data-client-6801",
+  "client_version": 6801,
+  "server_version": 6801,
+  "source_revision": 11151951,
+  "current_as_of": "2026-10-20",
+  "evidence_status": "source_verified_with_official_release_confirmation",
+  "sources": {
+    "hero_data": "github.deadlock-data.gameplay.8788b74b81cf",
+    "ability_data": "github.deadlock-data.gameplay.8788b74b81cf",
+    "ability_cards": "github.deadlock-data.gameplay.8788b74b81cf",
+    "ability_localization": "github.deadlock-data.english.8788b74b81cf",
+    "pre_release_comparison": "github.deadlock-data.gameplay.5b2911aa55e6",
+    "same_day_followup": "github.deadlock-data.gameplay.4956969a852d",
+    "release_announcement": "steam.news.nurse-harrow-release.1846651706696737"
+  },
+  "name": "Nurse Harrow",
+  "aliases": [],
+  "internal_hero_key": "hero_nurse",
+  "hero_type": "Marksman",
+  "role_localization_key": "hero_nurse_role",
+  "playstyle_localization_key": "hero_nurse_playstyle",
+  "localized_fields": {
+    "lore": "A respected pillar at the Marble Hill Possession Ward, Nurse Harrow has dedicated her life to combating the horrors of supernatural possession. A blend of care, severity, and detached pragmatism; Harrow has been called a saint by some of her patients, and a cruel governess by others. Both are probably true.<br><br>But while any sane person would question how and why Harrow keeps the pain of her patients stored in her medical bag,  none can question the results of her treatment program... cruel though it may be.",
+    "weapon_name": "Code Blue"
+  },
+  "availability": {
+    "selectable": true,
+    "recommended": false,
+    "disabled": false,
+    "in_development": false,
+    "in_hero_labs": false,
+    "released_date": "2026-10-20",
+    "release_confirmed_by_official_announcement": true,
+    "note": "Valve's October 20 announcement confirms Nurse Harrow's availability. Client 6801 is the first reviewed complete post-release configuration, not an exact launch-day pin."
+  },
+  "base_stats": {
+    "maximum_health": 730,
+    "health_regeneration_per_second": 0,
+    "light_melee_damage": 50,
+    "heavy_melee_damage": 116,
+    "move_speed_meters_per_second": 6.8,
+    "crouch_speed_meters_per_second": 4.75,
+    "sprint_speed_bonus_meters_per_second": 2.5,
+    "move_acceleration_source_units": 4,
+    "ground_dash": {
+      "speed_meters_per_second": 14.7,
+      "distance_meters": 10.0,
+      "duration_seconds": 0.68
+    },
+    "air_dash": {
+      "speed_meters_per_second": 17.0,
+      "distance_meters": 8.0,
+      "duration_seconds": 0.47
+    },
+    "stamina": {
+      "charges": 3,
+      "cooldown_seconds": 4.5000045000045,
+      "regeneration_per_second": 0.222222
+    },
+    "ability_resource": {
+      "maximum": 0,
+      "regeneration_per_second": 0
+    },
+    "spirit_duration_bonus_percent": 0,
+    "spirit_range_bonus_percent": 0,
+    "critical_damage_bonus_percent": -40.0,
+    "critical_damage_received_percent": 0.0,
+    "bullet_lifesteal_effectiveness": 1.0,
+    "spirit_lifesteal_effectiveness": 1.0
+  },
+  "per_boon_growth": {
+    "BulletDamage": 0.37436,
+    "MaxHealth": 32.0,
+    "PowerIncreases": 1,
+    "TechPower": 1.1,
+    "LightMeleeDamage": 1.58,
+    "HeavyMeleeDamage": 3.6656,
+    "DPS": 0.98517,
+    "SustainedDPS": 0.6773
+  },
+  "spirit_scaling": {},
+  "weapon": {
+    "BulletSpeed": 508.0,
+    "BulletDamage": 14.858,
+    "RoundsPerSecond": 2.6316,
+    "ClipSize": 11,
+    "ReloadTime": 1.9,
+    "ReloadMovespeed": 1.0,
+    "ReloadDelay": 0.0,
+    "ReloadSingle": false,
+    "FalloffStartRange": 19.99,
+    "FalloffEndRange": 57.51,
+    "FalloffStartScale": 1.0,
+    "FalloffEndScale": 0.1,
+    "FalloffBias": 0.5,
+    "BulletGravityScale": 0.0,
+    "BulletRadius": 0.254,
+    "BulletsPerShot": 1,
+    "BulletsPerBurst": 1,
+    "BurstInterShotInterval": 0,
+    "ShootMoveSpeed": 0.75,
+    "HitOnceAcrossAllBullets": false,
+    "CanCrit": true,
+    "AmmoConsumedPerShot": 1,
+    "ExplosionDamageScaleAtMaxRadius": 0.3,
+    "DPS": 39.1,
+    "SustainedDPS": 26.881,
+    "NameKey": "citadel_weapon_nurse_set",
+    "WeaponTypes": [
+      "Attribute_EWeaponAttribute_RapidFire",
+      "Attribute_EWeaponAttribute_LongRange"
+    ]
+  },
+  "generated_source_snapshot": {
+    "client_version": 6801,
+    "source_revision": 11151951,
+    "source": "github.deadlock-data.gameplay.8788b74b81cf",
+    "hero_data": {
+      "AbilityResourceMax": 0,
+      "AbilityResourceRegenPerSecond": 0,
+      "AirDashDistanceInMeters": 8.0,
+      "AirDashDuration": 0.47,
+      "AirDashSpeed": 17.0,
+      "BaseHealthRegen": 0,
+      "BaseWeaponDamageIncrease": 0,
+      "BoundAbilities": {
+        "1": {
+          "Name": "Leech Therapy",
+          "Key": "ability_nurse_leech_therapy"
+        },
+        "2": {
+          "Name": "Wretched Vapors",
+          "Key": "ability_nurse_adrenaline_rush"
+        },
+        "3": {
+          "Name": "Healing Needles",
+          "Key": "ability_nurse_healing_needles"
+        },
+        "4": {
+          "Name": "Lurking Terrors",
+          "Key": "ability_nurse_fear"
+        }
+      },
+      "CritDamageBonusPercent": -40.0,
+      "CritDamageReceivedPercent": 0.0,
+      "CrouchSpeed": 4.75,
+      "GroundDashDistanceInMeters": 10.0,
+      "GroundDashDuration": 0.68,
+      "GroundDashSpeed": 14.7,
+      "HeavyMeleeDamage": 116,
+      "HeroBulletLifestealEffectiveness": 1.0,
+      "HeroSpiritLifestealEffectiveness": 1.0,
+      "InDevelopment": false,
+      "InHeroLabs": false,
+      "IsDisabled": false,
+      "IsRecommended": false,
+      "IsSelectable": true,
+      "LevelScaling": {
+        "BulletDamage": 0.37436,
+        "MaxHealth": 32.0,
+        "PowerIncreases": 1,
+        "TechPower": 1.1,
+        "LightMeleeDamage": 1.58,
+        "HeavyMeleeDamage": 3.6656,
+        "DPS": 0.98517,
+        "SustainedDPS": 0.6773
+      },
+      "LightMeleeDamage": 50,
+      "Lore": "hero_nurse_lore",
+      "MaxHealth": 730,
+      "MaxMoveSpeed": 6.8,
+      "MoveAcceleration": 4,
+      "Name": "Nurse Harrow",
+      "OOCHealthRegen": 0,
+      "Playstyle": "hero_nurse_playstyle",
+      "ProcBuildUpRateScale": 1,
+      "ReloadSpeed": 0,
+      "Role": "hero_nurse_role",
+      "SpiritScaling": {},
+      "SprintSpeed": 2.5,
+      "Stamina": 3,
+      "StaminaCooldown": 4.5000045000045,
+      "StaminaRegenPerSecond": 0.222222,
+      "TechDuration": 0,
+      "TechRange": 0,
+      "Type": "Marksman",
+      "Weapon": {
+        "BulletSpeed": 508.0,
+        "BulletDamage": 14.858,
+        "RoundsPerSecond": 2.6316,
+        "ClipSize": 11,
+        "ReloadTime": 1.9,
+        "ReloadMovespeed": 1.0,
+        "ReloadDelay": 0.0,
+        "ReloadSingle": false,
+        "FalloffStartRange": 19.99,
+        "FalloffEndRange": 57.51,
+        "FalloffStartScale": 1.0,
+        "FalloffEndScale": 0.1,
+        "FalloffBias": 0.5,
+        "BulletGravityScale": 0.0,
+        "BulletRadius": 0.254,
+        "BulletsPerShot": 1,
+        "BulletsPerBurst": 1,
+        "BurstInterShotInterval": 0,
+        "ShootMoveSpeed": 0.75,
+        "HitOnceAcrossAllBullets": false,
+        "CanCrit": true,
+        "AmmoConsumedPerShot": 1,
+        "ExplosionDamageScaleAtMaxRadius": 0.3,
+        "DPS": 39.1,
+        "SustainedDPS": 26.881,
+        "NameKey": "citadel_weapon_nurse_set",
+        "WeaponTypes": [
+          "Attribute_EWeaponAttribute_RapidFire",
+          "Attribute_EWeaponAttribute_LongRange"
+        ]
+      },
+      "WeaponPowerScale": 1
+    },
+    "ability_data_source": "github.deadlock-data.gameplay.8788b74b81cf",
+    "ability_cards_source": "github.deadlock-data.gameplay.8788b74b81cf"
+  },
+  "abilities": [
+    {
+      "slot": 1,
+      "name": "Leech Therapy",
+      "internal_key": "ability_nurse_leech_therapy",
+      "data": {
+        "AbilityCastDelay": 0.1,
+        "AbilityCooldown": {
+          "Value": 30,
+          "Scale": {
+            "Value": 1,
+            "Type": "cooldown"
+          }
+        },
+        "AbilityDuration": {
+          "Value": 5,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "AbilityPostCastDuration": 0.2,
+        "AbilityUnitTargetLimit": 1,
+        "AllyModifier": {
+          "Class": "NurseLeechTherapyAlly",
+          "Subclass": "NurseLeechTherapyAlly"
+        },
+        "BehaviourBits": [
+          "BehaviorProjectile",
+          "BehaviorDisplaysDamageImpact",
+          "BehaviorCanHealPlayers",
+          "BehaviorProjectileFiredAsBullet",
+          "BehaviorCanSetQuickCast",
+          "BehaviorDontInterruptSlideOnCast"
+        ],
+        "ChannelMoveSpeed": 5,
+        "DPS": {
+          "Value": 23,
+          "Scale": {
+            "Value": 0.19,
+            "Type": "spirit"
+          }
+        },
+        "FireRatePerLeechPickup": 5,
+        "HealPercentOfLeechDamage": 100,
+        "IsDisabled": false,
+        "Key": "ability_nurse_leech_therapy",
+        "LeechCount": 4,
+        "LeechCrawlRadius": {
+          "Value": 8,
+          "Scale": [
+            {
+              "Value": 1.3,
+              "Type": "power_increase"
+            },
+            {
+              "Value": 1,
+              "Type": "range"
+            }
+          ]
+        },
+        "LeechCrawlRadiusExitGap": 5,
+        "LeechEatDurationPerSecond": 0.65,
+        "LeechEatTickRate": 0.38,
+        "LeechGroundLifetime": 180,
+        "LeechHuntCrawlSpeed": 3,
+        "LeechHuntLifetime": {
+          "Value": 9,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "LeechHuntLifetimeVariance": 0.55,
+        "LeechHuntMaxDrop": 3,
+        "LeechHuntSearchInterval": 0.2,
+        "LeechHuntSearchRadiusPercent": 150,
+        "LeechLeapArcHeight": 0.5,
+        "LeechLeapDuration": 0.4,
+        "LeechLungeSpeed": 15,
+        "LeechMoveSpeed": {
+          "Value": 2,
+          "Scale": {
+            "Value": 0.05,
+            "Type": "power_increase"
+          }
+        },
+        "LeechSpawnAngleJitter": 0.32,
+        "LeechSpawnSpreadMinPercent": 73,
+        "LeechSpawnSpreadPercent": 58,
+        "LeechStacksKeptOnDeathPercent": 50,
+        "MaxLeechBonusStacks": 10,
+        "Name": "Leech Therapy",
+        "PickupBonusModifier": {
+          "Class": "NurseLeechTherapyStackBonus",
+          "Subclass": "NurseLeechTherapyStackBonus"
+        },
+        "Radius": {
+          "Value": 6.5,
+          "Scale": {
+            "Value": 1,
+            "Type": "radius"
+          }
+        },
+        "RegenPerLeechPickup": {
+          "Value": 0.6,
+          "Scale": {
+            "Value": 0.13,
+            "Type": "power_increase"
+          }
+        },
+        "StacksLostOnDeathPercent": 25,
+        "TargetModifier": {
+          "Class": "NurseLeechTherapyTarget",
+          "Subclass": "NurseLeechTherapyTarget",
+          "EatingBuffsModifier": {
+            "Class": "Base",
+            "Subclass": "NurseLeechTherapyEatingBuffs"
+          }
+        },
+        "TickRate": 0.38,
+        "Upgrades": [
+          {
+            "LeechStaminaDrain": 0.3
+          },
+          {
+            "AbilityCooldown": -10,
+            "SpiritPowerPerLeechStack": 4
+          },
+          {
+            "MaxLeechBonusStacks": 8,
+            "DPS": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.3,
+                "Type": "spirit"
+              }
+            },
+            "Radius": 1
+          }
+        ]
+      },
+      "card": {
+        "Key": "ability_nurse_leech_therapy",
+        "Name": "Leech Therapy",
+        "DescKey": "ability_nurse_leech_therapy_desc",
+        "Info1": {
+          "Main": {
+            "Props": [
+              {
+                "Key": "DPS",
+                "Name": "Damage Per Second",
+                "Value": 23,
+                "Scale": {
+                  "Value": 0.19,
+                  "Type": "spirit"
+                },
+                "Type": "tech_damage"
+              },
+              {
+                "Key": "LeechEatDurationPerSecond",
+                "Name": "Buff Duration Drain Per Second",
+                "Value": 0.65,
+                "Type": "duration"
+              }
+            ]
+          },
+          "Alt": [],
+          "DescKey": "ability_nurse_leech_therapy_desc"
+        },
+        "Info2": {
+          "Main": {
+            "Props": [
+              {
+                "Key": "RegenPerLeechPickup",
+                "Name": "Health Regen Per Leech",
+                "Value": 0.6,
+                "Scale": {
+                  "Value": 0.13,
+                  "Type": "power_increase"
+                },
+                "Type": "healing"
+              },
+              {
+                "Key": "FireRatePerLeechPickup",
+                "Name": "Fire Rate Per Leech",
+                "Value": 5,
+                "Type": "fire_rate"
+              }
+            ]
+          },
+          "Alt": [
+            {
+              "Key": "MaxLeechBonusStacks",
+              "Name": "Max Leech Stacks",
+              "Value": 10
+            },
+            {
+              "Key": "LeechCrawlRadius",
+              "Name": "Leech Crawl Range",
+              "Value": 8,
+              "Scale": [
+                {
+                  "Value": 1.3,
+                  "Type": "power_increase"
+                },
+                {
+                  "Value": 1,
+                  "Type": "range"
+                }
+              ],
+              "Type": "distance"
+            },
+            {
+              "Key": "LeechStaminaDrain",
+              "Name": "Stamina Drain",
+              "Value": 0,
+              "Type": "stamina_recovery"
+            },
+            {
+              "Key": "SpiritPowerPerLeechStack",
+              "Name": "Spirit Power Per Leech",
+              "Value": 0,
+              "Type": "tech_damage"
+            }
+          ],
+          "DescKey": "ability_nurse_leech_therapy_leech_desc"
+        },
+        "Upgrades": [
+          {
+            "LeechStaminaDrain": 0.3,
+            "DescKey": "ability_nurse_leech_therapy_t1_desc"
+          },
+          {
+            "AbilityCooldown": -10,
+            "SpiritPowerPerLeechStack": 4,
+            "DescKey": "ability_nurse_leech_therapy_t2_desc"
+          },
+          {
+            "MaxLeechBonusStacks": 8,
+            "DPS": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.3,
+                "Type": "spirit"
+              }
+            },
+            "Radius": 1,
+            "DescKey": "ability_nurse_leech_therapy_t3_desc"
+          }
+        ],
+        "Headers": {
+          "AbilityCastDelay": {
+            "Name": "Cast Delay",
+            "Value": 0.1,
+            "Type": "cast"
+          },
+          "AbilityCooldown": {
+            "Name": "Cooldown",
+            "Value": 30,
+            "Scale": {
+              "Value": 1,
+              "Type": "cooldown"
+            },
+            "Type": "cooldown"
+          },
+          "AbilityDuration": {
+            "Name": "Duration",
+            "Value": 5,
+            "Scale": {
+              "Value": 1,
+              "Type": "duration"
+            },
+            "Type": "duration"
+          },
+          "Radius": {
+            "Name": "Radius",
+            "Value": 6.5,
+            "Scale": {
+              "Value": 1,
+              "Type": "radius"
+            },
+            "Type": "distance"
+          }
+        },
+        "Move": {
+          "ChannelMoveSpeed": {
+            "Name": "Channel Move Speed",
+            "Value": 5,
+            "Type": "move_speed"
+          }
+        },
+        "Other": {
+          "AbilityPostCastDuration": {
+            "Name": null,
+            "Value": 0.2
+          },
+          "AbilityUnitTargetLimit": {
+            "Name": null,
+            "Value": 1
+          },
+          "HealPercentOfLeechDamage": {
+            "Name": null,
+            "Value": 100
+          },
+          "LeechCount": {
+            "Name": null,
+            "Value": 4
+          },
+          "LeechCrawlRadiusExitGap": {
+            "Name": null,
+            "Value": 5
+          },
+          "LeechEatTickRate": {
+            "Name": null,
+            "Value": 0.38
+          },
+          "LeechGroundLifetime": {
+            "Name": null,
+            "Value": 180
+          },
+          "LeechHuntCrawlSpeed": {
+            "Name": null,
+            "Value": 3
+          },
+          "LeechHuntLifetime": {
+            "Name": null,
+            "Value": 9,
+            "Scale": {
+              "Value": 1,
+              "Type": "duration"
+            }
+          },
+          "LeechHuntLifetimeVariance": {
+            "Name": null,
+            "Value": 0.55
+          },
+          "LeechHuntMaxDrop": {
+            "Name": null,
+            "Value": 3
+          },
+          "LeechHuntSearchInterval": {
+            "Name": null,
+            "Value": 0.2
+          },
+          "LeechHuntSearchRadiusPercent": {
+            "Name": null,
+            "Value": 150
+          },
+          "LeechLeapArcHeight": {
+            "Name": null,
+            "Value": 0.5
+          },
+          "LeechLeapDuration": {
+            "Name": null,
+            "Value": 0.4
+          },
+          "LeechLungeSpeed": {
+            "Name": null,
+            "Value": 15
+          },
+          "LeechMoveSpeed": {
+            "Name": null,
+            "Value": 2,
+            "Scale": {
+              "Value": 0.05,
+              "Type": "power_increase"
+            }
+          },
+          "LeechSpawnAngleJitter": {
+            "Name": null,
+            "Value": 0.32
+          },
+          "LeechSpawnSpreadMinPercent": {
+            "Name": null,
+            "Value": 73
+          },
+          "LeechSpawnSpreadPercent": {
+            "Name": null,
+            "Value": 58
+          },
+          "LeechStacksKeptOnDeathPercent": {
+            "Name": null,
+            "Value": 50
+          },
+          "StacksLostOnDeathPercent": {
+            "Name": null,
+            "Value": 25
+          },
+          "TickRate": {
+            "Name": null,
+            "Value": 0.38
+          }
+        }
+      },
+      "descriptions": [
+        {
+          "localization_key": "ability_nurse_leech_therapy_desc",
+          "card_paths": [
+            "card.DescKey",
+            "card.Info1.DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Throw a jar of leeches that attach to enemies, dealing {g:citadel_inline_attribute:'SpiritDPS'} and <span class=\"highlight\">eating away at the duration of enemy buffs</span>.",
+          "plain_text": "Throw a jar of leeches that attach to enemies, dealing spirit damage over time and eating away at the duration of enemy buffs."
+        },
+        {
+          "localization_key": "ability_nurse_leech_therapy_leech_desc",
+          "card_paths": [
+            "card.Info2.DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Harrow can pick up leeches after they finish feeding, {g:citadel_inline_attribute:'Healing'} her for the health drained and permanently granting {g:citadel_inline_attribute:'Regen'} and {g:citadel_inline_attribute:'FireRate'}. <br><br><span class=\"small_diminish\">25% of your leech stacks are lost on death.</span>",
+          "plain_text": "Harrow can pick up leeches after they finish feeding, healing her for the health drained and permanently granting regeneration and fire rate.\n25% of your leech stacks are lost on death."
+        },
+        {
+          "localization_key": "ability_nurse_leech_therapy_t1_desc",
+          "card_paths": [
+            "card.Upgrades[0].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Leeches drain stamina and restore it to you on pickup",
+          "plain_text": "Leeches drain stamina and restore it to you on pickup"
+        },
+        {
+          "localization_key": "ability_nurse_leech_therapy_t2_desc",
+          "card_paths": [
+            "card.Upgrades[1].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "-10s Cooldown<br>+4 Spirit Power Per Leech",
+          "plain_text": "-10s Cooldown\n+4 Spirit Power Per Leech"
+        },
+        {
+          "localization_key": "ability_nurse_leech_therapy_t3_desc",
+          "card_paths": [
+            "card.Upgrades[2].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+1m Radius<br>+0.3 Spirit Scaling<br>+8 Max Leech Stacks",
+          "plain_text": "+1m Radius\n+0.3 Spirit Scaling\n+8 Max Leech Stacks"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "Wretched Vapors",
+      "internal_key": "ability_nurse_adrenaline_rush",
+      "data": {
+        "AbilityCastDelay": 0.2,
+        "AbilityCastRange": {
+          "Value": 13,
+          "Scale": {
+            "Value": 1,
+            "Type": "range"
+          }
+        },
+        "AbilityCooldown": {
+          "Value": 40,
+          "Scale": {
+            "Value": 1,
+            "Type": "cooldown"
+          }
+        },
+        "AbilityCooldownBetweenCharge": -1.0,
+        "AbilityDuration": {
+          "Value": 4,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "AbilityUnitTargetLimit": 1,
+        "BehaviourBits": [
+          "BehaviorAllowAltCast",
+          "BehaviorCanSetQuickCast",
+          "BehaviorDontInterruptSlideOnCast",
+          "BehaviorUseInstantCastUnitTargetUi",
+          "BehaviorAllowSelfCast"
+        ],
+        "BuffModifier": {
+          "Class": "NurseAdrenalineRushBuff",
+          "Subclass": "NurseAdrenalineRushBuff"
+        },
+        "ChannelMoveSpeed": -1,
+        "CrashDuration": 4,
+        "CrashModifier": {
+          "Class": "NurseAdrenalineRushCrash",
+          "Subclass": "NurseAdrenalineRushCrash"
+        },
+        "CrashTimeScalePenaltyPercent": 20,
+        "DamageSpiritThresholdPercent": 6,
+        "DeferredDamageBonusPercent": 30,
+        "DeferredDamagePercent": 100,
+        "IsDisabled": false,
+        "Key": "ability_nurse_adrenaline_rush",
+        "Name": "Wretched Vapors",
+        "RushTimeScaleBonusPercent": {
+          "Value": 25,
+          "Scale": {
+            "Value": 0.06,
+            "Type": "spirit"
+          }
+        },
+        "Upgrades": [
+          {
+            "AbilityCooldown": -15,
+            "AbilityCastRange": 7
+          },
+          {
+            "AbilityDuration": 1,
+            "HealingEffectivenessPercent": 20,
+            "HealAmpRegenPercent": 20
+          },
+          {
+            "RushTimeScaleBonusPercent": 15,
+            "DispelDebuffs": 1
+          }
+        ]
+      },
+      "card": {
+        "Key": "ability_nurse_adrenaline_rush",
+        "Name": "Wretched Vapors",
+        "DescKey": "ability_nurse_adrenaline_rush_desc",
+        "Info1": {
+          "Main": {
+            "Props": [
+              {
+                "Key": "RushTimeScaleBonusPercent",
+                "Name": "Rush Speed",
+                "Value": 25,
+                "Scale": {
+                  "Value": 0.06,
+                  "Type": "spirit"
+                },
+                "Type": "move_speed"
+              },
+              {
+                "Key": "AbilityDuration",
+                "Name": "Duration",
+                "Value": 4,
+                "Scale": {
+                  "Value": 1,
+                  "Type": "duration"
+                },
+                "Type": "duration"
+              },
+              {
+                "Key": "DeferredDamageBonusPercent",
+                "Name": "Extra Damage Taken",
+                "Value": 30,
+                "Type": "damage"
+              }
+            ]
+          },
+          "Alt": [
+            {
+              "Key": "CrashDuration",
+              "Name": "Crash Duration",
+              "Value": 4,
+              "Type": "duration"
+            },
+            {
+              "Key": "CrashTimeScalePenaltyPercent",
+              "Name": "Crash Slowdown",
+              "Value": 20,
+              "Type": "slow"
+            }
+          ],
+          "DescKey": "ability_nurse_adrenaline_rush_desc"
+        },
+        "Upgrades": [
+          {
+            "AbilityCooldown": -15,
+            "AbilityCastRange": 7,
+            "DescKey": "ability_nurse_adrenaline_rush_t1_desc"
+          },
+          {
+            "AbilityDuration": 1,
+            "HealingEffectivenessPercent": 20,
+            "HealAmpRegenPercent": 20,
+            "DescKey": "ability_nurse_adrenaline_rush_t2_desc"
+          },
+          {
+            "RushTimeScaleBonusPercent": 15,
+            "DispelDebuffs": 1,
+            "DescKey": "ability_nurse_adrenaline_rush_t3_desc"
+          }
+        ],
+        "Headers": {
+          "AbilityCastDelay": {
+            "Name": "Cast Delay",
+            "Value": 0.2,
+            "Type": "cast"
+          },
+          "AbilityCastRange": {
+            "Name": "Cast Range",
+            "Value": 13,
+            "Scale": {
+              "Value": 1,
+              "Type": "range"
+            },
+            "Type": "range"
+          },
+          "AbilityCooldown": {
+            "Name": "Cooldown",
+            "Value": 40,
+            "Scale": {
+              "Value": 1,
+              "Type": "cooldown"
+            },
+            "Type": "cooldown"
+          },
+          "AbilityCooldownBetweenCharge": {
+            "Name": "Charge Delay",
+            "Value": -1.0,
+            "Type": "charge_cooldown"
+          },
+          "AbilityDuration": {
+            "Name": "Duration",
+            "Value": 4,
+            "Scale": {
+              "Value": 1,
+              "Type": "duration"
+            },
+            "Type": "duration"
+          }
+        },
+        "Move": {
+          "ChannelMoveSpeed": {
+            "Name": "Channel Move Speed",
+            "Value": -1,
+            "Type": "move_speed"
+          }
+        },
+        "Buff": {
+          "DeferredDamagePercent": {
+            "Name": "Damage Deferred",
+            "Value": 100,
+            "Type": "bullet_armor_up"
+          }
+        },
+        "Other": {
+          "AbilityUnitTargetLimit": {
+            "Name": null,
+            "Value": 1
+          },
+          "DamageSpiritThresholdPercent": {
+            "Name": null,
+            "Value": 6
+          }
+        }
+      },
+      "descriptions": [
+        {
+          "localization_key": "ability_nurse_adrenaline_rush_desc",
+          "card_paths": [
+            "card.DescKey",
+            "card.Info1.DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Crack open a vial to release an ethereal vapor onto yourself or an ally that causes a rush, then a crash.<br><br><span class=\"diminish\">Specter Rush:</span> While it lasts, increases the speed of all actions and temporarily <span class=\"highlight\">numbs all incoming damage</span> creating looming specters.<br><br><span class=\"diminish\">Specter Crash:</span> When the vapors wear off, all actions are slower and any remaining specters <span class=\"highlight\">deal their delayed damage plus extra damage</span>.<br><br><span class=\"small_diminish\">Incoming healing will prioritize removing specters first, preventing them from dealing damage.</span>",
+          "plain_text": "Crack open a vial to release an ethereal vapor onto yourself or an ally that causes a rush, then a crash.\nSpecter Rush: While it lasts, increases the speed of all actions and temporarily numbs all incoming damage creating looming specters.\nSpecter Crash: When the vapors wear off, all actions are slower and any remaining specters deal their delayed damage plus extra damage.\nIncoming healing will prioritize removing specters first, preventing them from dealing damage."
+        },
+        {
+          "localization_key": "ability_nurse_adrenaline_rush_t1_desc",
+          "card_paths": [
+            "card.Upgrades[0].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "-15s Cooldown<br>+7m Cast Range",
+          "plain_text": "-15s Cooldown\n+7m Cast Range"
+        },
+        {
+          "localization_key": "ability_nurse_adrenaline_rush_t2_desc",
+          "card_paths": [
+            "card.Upgrades[1].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+1s Duration<br>+20% Healing Effectiveness",
+          "plain_text": "+1s Duration\n+20% Healing Effectiveness"
+        },
+        {
+          "localization_key": "ability_nurse_adrenaline_rush_t3_desc",
+          "card_paths": [
+            "card.Upgrades[2].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+15% Rush Speed<br>Dispels non-ult debuffs",
+          "plain_text": "+15% Rush Speed\nDispels non-ult debuffs"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "Healing Needles",
+      "internal_key": "ability_nurse_healing_needles",
+      "data": {
+        "AbilityCastDelay": 0.1,
+        "AbilityCharges": {
+          "Value": 1,
+          "Scale": {
+            "Value": 1,
+            "Type": "max_charges"
+          }
+        },
+        "AbilityChargesConditionally": 1,
+        "AbilityChargesInitial": 1,
+        "AbilityCooldownBetweenCharge": -1.0,
+        "AbilityUnitTargetLimit": 1,
+        "BehaviourBits": [
+          "BehaviorNoTarget",
+          "BehaviorDisplaysDamageImpact",
+          "BehaviorDontInterruptSlideOnCast",
+          "BehaviorDoNotAllowSpamProc"
+        ],
+        "BuffExtendMaxDurationPercent": 200,
+        "BuffModifier": {
+          "Class": "NurseHealingNeedlesBuff",
+          "Subclass": "NurseHealingNeedlesBuff",
+          "StatusEffectPriority": 0
+        },
+        "BuildUpDuration": 5,
+        "BuildUpModifier": {
+          "Class": "CitadelBaseBuildup",
+          "Subclass": "NurseLifeforceBuildup",
+          "BuildUpDecayDelay": 3.0
+        },
+        "ChannelMoveSpeed": -1,
+        "ChargeGenPctScale": {
+          "Value": 100,
+          "Scale": {
+            "Value": -1.0,
+            "Type": "cooldown"
+          }
+        },
+        "ChargeHitCooldown": 0.15,
+        "ChargePercentPerAbilityHit": 1.26,
+        "ChargePercentPerBulletHit": 1.26,
+        "ChargePercentPerHeadshot": 2.52,
+        "ChargePercentPerHeavyMelee": 15.12,
+        "ChargePercentPerLightMelee": 7.56,
+        "ChargePercentPerSecondPerLeech": 0.15,
+        "HeadshotHealBonusPercent": 15,
+        "HealRegen": {
+          "Value": 25,
+          "Scale": {
+            "Value": 0.2,
+            "Type": "spirit"
+          }
+        },
+        "IsDisabled": false,
+        "Key": "ability_nurse_healing_needles",
+        "Name": "Healing Needles",
+        "NonHeroChargeScalePercent": 35,
+        "ProcModifier": {
+          "Class": "Base",
+          "Subclass": "NurseLifeforceProc"
+        },
+        "SecondaryShotHealPercent": 50,
+        "SelfModifier": {
+          "Class": "NurseHealingNeedlesEquipped",
+          "Subclass": "NurseHealingNeedlesEquipped"
+        },
+        "SwapEndDelay": 1.8,
+        "SwapInDelay": 1.3,
+        "Upgrades": [
+          {
+            "AbilityCharges": 1
+          },
+          {
+            "StaminaRestorePerHit": 0.6,
+            "HealRegen": 20
+          },
+          {
+            "HealRegen": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.4,
+                "Type": "spirit"
+              }
+            },
+            "BuffExtendPercentPerShot": 6
+          }
+        ]
+      },
+      "card": {
+        "Key": "ability_nurse_healing_needles",
+        "Name": "Healing Needles",
+        "DescKey": "ability_nurse_healing_needles_desc",
+        "Info1": {
+          "Main": {
+            "Props": [
+              {
+                "Title": "On Hit Friendly:",
+                "Key": "HealRegen",
+                "Name": "Heal Per Shot",
+                "Value": 25,
+                "Scale": {
+                  "Value": 0.2,
+                  "Type": "spirit"
+                },
+                "Type": "healing"
+              }
+            ]
+          },
+          "Alt": [
+            {
+              "Key": "HeadshotHealBonusPercent",
+              "Name": "Headshot Heal Bonus",
+              "Value": 15,
+              "Type": "healing"
+            },
+            {
+              "Key": "ChargePercentPerSecondPerLeech",
+              "Name": "Charge Per Leech",
+              "Value": 0.15
+            },
+            {
+              "Key": "StaminaRestorePerHit",
+              "Name": "Stamina Per Shot",
+              "Value": 0.0,
+              "Type": "stamina_recovery"
+            }
+          ],
+          "DescKey": "ability_nurse_healing_needles_desc"
+        },
+        "Upgrades": [
+          {
+            "AbilityCharges": 1,
+            "DescKey": "ability_nurse_healing_needles_t1_desc"
+          },
+          {
+            "StaminaRestorePerHit": 0.6,
+            "HealRegen": 20,
+            "DescKey": "ability_nurse_healing_needles_t2_desc"
+          },
+          {
+            "HealRegen": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.4,
+                "Type": "spirit"
+              }
+            },
+            "BuffExtendPercentPerShot": 6,
+            "DescKey": "ability_nurse_healing_needles_t3_desc"
+          }
+        ],
+        "Headers": {
+          "AbilityCastDelay": {
+            "Name": "Cast Delay",
+            "Value": 0.1,
+            "Type": "cast"
+          },
+          "AbilityCharges": {
+            "Name": "Charges",
+            "Value": 1,
+            "Scale": {
+              "Value": 1,
+              "Type": "max_charges"
+            },
+            "Type": "cast"
+          },
+          "AbilityCooldownBetweenCharge": {
+            "Name": "Charge Delay",
+            "Value": -1.0,
+            "Type": "charge_cooldown"
+          }
+        },
+        "Duration": {
+          "ChargeHitCooldown": {
+            "Name": null,
+            "Value": 0.15,
+            "Type": "duration"
+          }
+        },
+        "Move": {
+          "ChannelMoveSpeed": {
+            "Name": "Channel Move Speed",
+            "Value": -1,
+            "Type": "move_speed"
+          }
+        },
+        "Other": {
+          "AbilityChargesConditionally": {
+            "Name": null,
+            "Value": 1
+          },
+          "AbilityChargesInitial": {
+            "Name": null,
+            "Value": 1
+          },
+          "AbilityUnitTargetLimit": {
+            "Name": null,
+            "Value": 1
+          },
+          "BuffExtendMaxDurationPercent": {
+            "Name": null,
+            "Value": 200
+          },
+          "BuildUpDuration": {
+            "Name": null,
+            "Value": 5
+          },
+          "ChargeGenPctScale": {
+            "Name": "Charge Rate",
+            "Value": 100,
+            "Scale": {
+              "Value": -1.0,
+              "Type": "cooldown"
+            }
+          },
+          "ChargePercentPerAbilityHit": {
+            "Name": null,
+            "Value": 1.26
+          },
+          "ChargePercentPerBulletHit": {
+            "Name": null,
+            "Value": 1.26
+          },
+          "ChargePercentPerHeadshot": {
+            "Name": null,
+            "Value": 2.52
+          },
+          "ChargePercentPerHeavyMelee": {
+            "Name": null,
+            "Value": 15.12
+          },
+          "ChargePercentPerLightMelee": {
+            "Name": null,
+            "Value": 7.56
+          },
+          "NonHeroChargeScalePercent": {
+            "Name": null,
+            "Value": 35
+          },
+          "SecondaryShotHealPercent": {
+            "Name": null,
+            "Value": 50
+          },
+          "SwapEndDelay": {
+            "Name": null,
+            "Value": 1.8
+          },
+          "SwapInDelay": {
+            "Name": null,
+            "Value": 1.3
+          }
+        }
+      },
+      "descriptions": [
+        {
+          "localization_key": "ability_nurse_healing_needles_desc",
+          "card_paths": [
+            "card.DescKey",
+            "card.Info1.DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Load your weapon with a full clip of syringes that {g:citadel_inline_attribute:'Heal'} allies. <span class=\"highlight\">Dealing damage</span> recovers charges, and each leech you have collected slowly restores them.<br><br>Reloading spends a charge for a fresh clip.<br><br><span class=\"small_diminish\">Unused syringes are refunded as a partial charge. Recast to put them away.</span>",
+          "plain_text": "Load your weapon with a full clip of syringes that heal allies. Dealing damage recovers charges, and each leech you have collected slowly restores them.\nReloading spends a charge for a fresh clip.\nUnused syringes are refunded as a partial charge. Recast to put them away."
+        },
+        {
+          "localization_key": "ability_nurse_healing_needles_t1_desc",
+          "card_paths": [
+            "card.Upgrades[0].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+1 Max Charge",
+          "plain_text": "+1 Max Charge"
+        },
+        {
+          "localization_key": "ability_nurse_healing_needles_t2_desc",
+          "card_paths": [
+            "card.Upgrades[1].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+20 Heal Per Shot<br>Shots restore 0.6 stamina",
+          "plain_text": "+20 Heal Per Shot\nShots restore 0.6 stamina"
+        },
+        {
+          "localization_key": "ability_nurse_healing_needles_t3_desc",
+          "card_paths": [
+            "card.Upgrades[2].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+0.4 Spirit Scaling<br>Shots extend non-ultimate buff durations by 6%, up to their max duration",
+          "plain_text": "+0.4 Spirit Scaling\nShots extend non-ultimate buff durations by 6%, up to their max duration"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "name": "Lurking Terrors",
+      "internal_key": "ability_nurse_fear",
+      "data": {
+        "AbilityCastDelay": 1.3,
+        "AbilityCastRange": {
+          "Value": 35,
+          "Scale": {
+            "Value": 1,
+            "Type": "range"
+          }
+        },
+        "AbilityChannelTime": {
+          "Value": 7.0,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "AbilityCooldown": {
+          "Value": 200.0,
+          "Scale": {
+            "Value": 1,
+            "Type": "cooldown"
+          }
+        },
+        "AbilityCooldownBetweenCharge": -1.0,
+        "AbilityUnitTargetLimit": 1,
+        "AirControlAccelPercent": -50,
+        "AirDrag": 3,
+        "AutoCastDelayModifier": {
+          "Class": "Base",
+          "Subclass": "Castdelay"
+        },
+        "BehaviourBits": [
+          "BehaviorChannelled",
+          "BehaviorNoTarget",
+          "BehaviorDisplaysDamageImpact",
+          "BehaviorShowCastRangeAsSatSphereWhileCasting",
+          "BehaviorDontInterruptSlideOnCast",
+          "BehaviorDisplaysDamageImpact"
+        ],
+        "BuildupDecayTime": 10.0,
+        "BuildupLookAngle": 80,
+        "BuildupLookAngleFull": 55,
+        "BuildupModifier": {
+          "Class": "NurseFearBuildup",
+          "Subclass": "NurseFearBuildup",
+          "BuildUpDecayDelay": 0.6
+        },
+        "BuildupTickRate": 0.075,
+        "BuildupTime": 1.3,
+        "CameraTurnRateMax": 15,
+        "ChannelMoveSpeed": 3.5,
+        "ConeAngle": 180,
+        "DPS": {
+          "Value": 60,
+          "Scale": {
+            "Value": 0.3,
+            "Type": "spirit"
+          }
+        },
+        "DebuffDuration": {
+          "Value": 2.2,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "DebuffModifier": {
+          "Class": "CitadelNurseFearDebuff",
+          "Subclass": "CitadelNurseFearDebuff",
+          "SteerTurnRate": 50,
+          "ReturnTurnRate": 50
+        },
+        "ExtraSweepConeAngle": 40,
+        "ExtraSweepOffsetBehindCaster": 40,
+        "ExtraSweepRange": {
+          "Value": 4,
+          "Scale": {
+            "Value": 1,
+            "Type": "range"
+          }
+        },
+        "FacingAwayDamagePercent": 50,
+        "FallSpeedMax": 1,
+        "FearDurationPerLeechStack": {
+          "Value": 0.1,
+          "Scale": {
+            "Value": 1,
+            "Type": "duration"
+          }
+        },
+        "FireRateSlow": 30,
+        "GazeLingerDuration": 0.3,
+        "GazeModifier": {
+          "Class": "CitadelNurseGaze",
+          "Subclass": "NurseFearGaze",
+          "EnabledStateMask": [
+            "DashDisabledDebuff",
+            "SilenceMovementAbilites"
+          ]
+        },
+        "ImmunityModifier": {
+          "Class": "Base",
+          "Subclass": "NurseFearImmunity"
+        },
+        "IsDisabled": false,
+        "Key": "ability_nurse_fear",
+        "LaunchHeight": 7.8,
+        "LookBuildupScalePercent": 35,
+        "Name": "Lurking Terrors",
+        "PitchScaleMax": 1.3,
+        "PitchScaleMin": 1.0,
+        "SlowLingerDuration": 0.5,
+        "SlowModifier": {
+          "Class": "SlowBase",
+          "Subclass": "NurseFearSlow",
+          "EnabledStateMask": [
+            "ZiplineDisabled"
+          ]
+        },
+        "SlowPercent": 30,
+        "TargetMantleAttemptInterval": 0.5,
+        "TickRate": 0.15,
+        "Upgrades": [
+          {
+            "AbilityCooldown": -50
+          },
+          {
+            "SlowPercent": 20,
+            "FireRateSlow": 20,
+            "DPS": 30
+          },
+          {
+            "ChannelDamageImmune": 1,
+            "AbilityChannelTime": 3.0,
+            "DPS": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.5,
+                "Type": "spirit"
+              }
+            }
+          }
+        ],
+        "VolScaleMax": 1.0,
+        "VolScaleMin": 0.35
+      },
+      "card": {
+        "Key": "ability_nurse_fear",
+        "Name": "Lurking Terrors",
+        "DescKey": "ability_nurse_fear_desc",
+        "Info1": {
+          "Main": {
+            "Props": [
+              {
+                "Key": "DPS",
+                "Name": "Damage Per Second",
+                "Value": 60,
+                "Scale": {
+                  "Value": 0.3,
+                  "Type": "spirit"
+                },
+                "Type": "tech_damage"
+              },
+              {
+                "Key": "DebuffDuration",
+                "NameKey": "FearDuration",
+                "Name": "Fear Duration",
+                "Value": 2.2,
+                "Scale": {
+                  "Value": 1,
+                  "Type": "duration"
+                },
+                "Type": "duration"
+              }
+            ]
+          },
+          "Alt": [
+            {
+              "Key": "BuildupTime",
+              "NameKey": "FearBuildupTime",
+              "Name": "Fear Buildup Time",
+              "Value": 1.3,
+              "Type": "duration"
+            },
+            {
+              "Key": "FearDurationPerLeechStack",
+              "Name": "Fear Duration Per Leech",
+              "Value": 0.1,
+              "Scale": {
+                "Value": 1,
+                "Type": "duration"
+              },
+              "Type": "duration"
+            },
+            {
+              "Key": "SlowPercent",
+              "Name": "Move Speed",
+              "Value": 30,
+              "Type": "slow"
+            },
+            {
+              "Key": "FireRateSlow",
+              "Name": "Fire Rate",
+              "Value": 30,
+              "Type": "fire_rate"
+            }
+          ],
+          "DescKey": "ability_nurse_fear_desc"
+        },
+        "Upgrades": [
+          {
+            "AbilityCooldown": -50
+          },
+          {
+            "SlowPercent": 20,
+            "FireRateSlow": 20,
+            "DPS": 30,
+            "DescKey": "ability_nurse_fear_t2_desc"
+          },
+          {
+            "ChannelDamageImmune": 1,
+            "AbilityChannelTime": 3.0,
+            "DPS": {
+              "Value": 0,
+              "Scale": {
+                "Value": 0.5,
+                "Type": "spirit"
+              }
+            },
+            "DescKey": "ability_nurse_fear_t3_desc"
+          }
+        ],
+        "Headers": {
+          "AbilityCastDelay": {
+            "Name": "Cast Delay",
+            "Value": 1.3,
+            "Type": "cast"
+          },
+          "AbilityCastRange": {
+            "Name": "Cast Range",
+            "Value": 35,
+            "Scale": {
+              "Value": 1,
+              "Type": "range"
+            },
+            "Type": "range"
+          },
+          "AbilityChannelTime": {
+            "Name": "Channel Duration",
+            "Value": 7.0,
+            "Scale": {
+              "Value": 1,
+              "Type": "duration"
+            },
+            "Type": "cast"
+          },
+          "AbilityCooldown": {
+            "Name": "Cooldown",
+            "Value": 200.0,
+            "Scale": {
+              "Value": 1,
+              "Type": "cooldown"
+            },
+            "Type": "cooldown"
+          },
+          "AbilityCooldownBetweenCharge": {
+            "Name": "Charge Delay",
+            "Value": -1.0,
+            "Type": "charge_cooldown"
+          }
+        },
+        "Duration": {
+          "BuildupDecayTime": {
+            "Name": null,
+            "Value": 10.0,
+            "Type": "duration"
+          },
+          "GazeLingerDuration": {
+            "Name": "Stamina Lock Linger",
+            "Value": 0.3,
+            "Type": "duration"
+          }
+        },
+        "Move": {
+          "ChannelMoveSpeed": {
+            "Name": "Channel Move Speed",
+            "Value": 3.5,
+            "Type": "move_speed"
+          }
+        },
+        "Other": {
+          "AbilityUnitTargetLimit": {
+            "Name": null,
+            "Value": 1
+          },
+          "AirControlAccelPercent": {
+            "Name": "Air Acceleration",
+            "Value": -50
+          },
+          "AirDrag": {
+            "Name": null,
+            "Value": 3
+          },
+          "BuildupLookAngle": {
+            "Name": null,
+            "Value": 80
+          },
+          "BuildupLookAngleFull": {
+            "Name": null,
+            "Value": 55
+          },
+          "BuildupTickRate": {
+            "Name": null,
+            "Value": 0.075
+          },
+          "CameraTurnRateMax": {
+            "Name": null,
+            "Value": 15
+          },
+          "ConeAngle": {
+            "Name": "Cone Angle",
+            "Value": 180
+          },
+          "ExtraSweepConeAngle": {
+            "Name": null,
+            "Value": 40
+          },
+          "ExtraSweepOffsetBehindCaster": {
+            "Name": null,
+            "Value": 40
+          },
+          "ExtraSweepRange": {
+            "Name": null,
+            "Value": 4,
+            "Scale": {
+              "Value": 1,
+              "Type": "range"
+            }
+          },
+          "FacingAwayDamagePercent": {
+            "Name": null,
+            "Value": 50
+          },
+          "FallSpeedMax": {
+            "Name": null,
+            "Value": 1
+          },
+          "LaunchHeight": {
+            "Name": null,
+            "Value": 7.8
+          },
+          "LookBuildupScalePercent": {
+            "Name": null,
+            "Value": 35
+          },
+          "PitchScaleMax": {
+            "Name": null,
+            "Value": 1.3
+          },
+          "PitchScaleMin": {
+            "Name": null,
+            "Value": 1.0
+          },
+          "SlowLingerDuration": {
+            "Name": null,
+            "Value": 0.5
+          },
+          "TargetMantleAttemptInterval": {
+            "Name": null,
+            "Value": 0.5
+          },
+          "TickRate": {
+            "Name": null,
+            "Value": 0.15
+          },
+          "VolScaleMax": {
+            "Name": null,
+            "Value": 1.0
+          },
+          "VolScaleMin": {
+            "Name": null,
+            "Value": 0.35
+          }
+        }
+      },
+      "descriptions": [
+        {
+          "localization_key": "ability_nurse_fear_desc",
+          "card_paths": [
+            "card.DescKey",
+            "card.Info1.DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "Open your bag and reveal the horrors you carry inside, dealing {g:citadel_inline_attribute:'SpiritDPS'} to enemies in front of you. Enemies <span class=\"highlight\">looking at you</span> build up terror and <span class=\"highlight\">cannot use stamina or movement abilities</span>. At max terror, they <span class=\"highlight\">flee in fear away from you</span>.<br><br>Each leech you have collected adds <span class=\"highlight\">fear duration</span>.<br><span class=\"diminish\"><br>Enemies facing away from you take 50% damage unless feared.</span>",
+          "plain_text": "Open your bag and reveal the horrors you carry inside, dealing spirit damage over time to enemies in front of you. Enemies looking at you build up terror and cannot use stamina or movement abilities. At max terror, they flee in fear away from you.\nEach leech you have collected adds fear duration.\nEnemies facing away from you take 50% damage unless feared."
+        },
+        {
+          "localization_key": "ability_nurse_fear_t2_desc",
+          "card_paths": [
+            "card.Upgrades[1].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "-20% Move Speed and Fire Rate<br>+30 DPS",
+          "plain_text": "-20% Move Speed and Fire Rate\n+30 DPS"
+        },
+        {
+          "localization_key": "ability_nurse_fear_t3_desc",
+          "card_paths": [
+            "card.Upgrades[2].DescKey"
+          ],
+          "source": "github.deadlock-data.english.8788b74b81cf",
+          "raw_text": "+3s Channel Time<br>+0.5 Spirit Scaling<br>Immune to damage while channeling",
+          "plain_text": "+3s Channel Time\n+0.5 Spirit Scaling\nImmune to damage while channeling"
+        }
+      ]
+    }
+  ],
+  "supporting_ability_data": {
+    "not_numbered_in_hero_bound_abilities": true,
+    "note": "Client 6801 contains exactly four Nurse ability-data records, matching the four numbered hero bindings; no additional unbound Nurse ability is represented.",
+    "records": {}
+  },
+  "supporting_npc_data": {
+    "note": "Generated client support record for Nurse's leech; configured fields are not independent runtime or placement tests.",
+    "records": {
+      "npc_nurse_leech": {
+        "Acceleration": 0,
+        "CapsuleHeightOverride": 0.2032,
+        "CapsuleRadiusOverride": 0.1016,
+        "CollectRadius": 2.2,
+        "CrawlCycleCurve": {
+          "pline": [
+            {
+              "x": 0.0,
+              "y": 1.498167,
+              "SlopeIncoming": 0.6,
+              "SlopeOutgoing": 0.6
+            },
+            {
+              "x": 0.49625,
+              "y": 0.198833,
+              "SlopeIncoming": 0.0,
+              "SlopeOutgoing": 0.005833
+            },
+            {
+              "x": 1.0,
+              "y": 1.504,
+              "SlopeIncoming": 0.6,
+              "SlopeOutgoing": 0.6
+            }
+          ],
+          "tangents": [
+            {
+              "IncomingTangent": "CURVE_TANGENT_FREE",
+              "OutgoingTangent": "CURVE_TANGENT_FREE"
+            },
+            {
+              "IncomingTangent": "CURVE_TANGENT_FREE",
+              "OutgoingTangent": "CURVE_TANGENT_SPLINE"
+            },
+            {
+              "IncomingTangent": "CURVE_TANGENT_FREE",
+              "OutgoingTangent": "CURVE_TANGENT_FREE"
+            }
+          ],
+          "vDomainMins": [
+            0.0,
+            0.0
+          ],
+          "vDomainMaxs": [
+            1.0,
+            2.0
+          ]
+        },
+        "CrawlCycleDuration": 0.85,
+        "CrawlRadius": 10.16,
+        "DropOutSpeed": [
+          80.0,
+          120.0
+        ],
+        "DropUpSpeed": [
+          30.0,
+          200.0
+        ],
+        "HuntingRenderColor": [
+          116,
+          127,
+          140
+        ],
+        "JarLaunchUpSpeed": [
+          350.0,
+          600.0
+        ],
+        "MaxHealth": 1,
+        "MaxScaleDuration": 7.0,
+        "MeleeAttemptRange": 0.0,
+        "MeleeHitRange": 0.0,
+        "MinScaleDuration": 0.0,
+        "Name": "npc_nurse_leech",
+        "OutlineRange": 50.8,
+        "OutlineThroughWalls": true,
+        "OutlineWhenVisible": true,
+        "RunSpeed": 2.54,
+        "SightRangeNPCs": 0.0,
+        "SightRangePlayers": 0.0,
+        "TrailRadius": 0.254,
+        "TrailRadiusHunting": 0.1524,
+        "TurnRate": 180.0,
+        "WalkSpeed": 2.54
+      }
+    }
+  },
+  "pre_release_comparison": {
+    "client_version": 6793,
+    "source_revision": 11140748,
+    "source": "github.deadlock-data.gameplay.5b2911aa55e6",
+    "status": "selectable but incomplete Nurse placeholder; do not use these values as released or launch stats",
+    "comparison_scope": "All changed top-level hero-data fields between the identical client-6793 through client-6796 Nurse placeholder and first reviewed complete client-6801 configuration.",
+    "changed_hero_data_fields": {
+      "BaseHealthRegen": {
+        "client_6793": 2.0,
+        "client_6801": 0
+      },
+      "BoundAbilities": {
+        "client_6793": {},
+        "client_6801": {
+          "1": {
+            "Name": "Leech Therapy",
+            "Key": "ability_nurse_leech_therapy"
+          },
+          "2": {
+            "Name": "Wretched Vapors",
+            "Key": "ability_nurse_adrenaline_rush"
+          },
+          "3": {
+            "Name": "Healing Needles",
+            "Key": "ability_nurse_healing_needles"
+          },
+          "4": {
+            "Name": "Lurking Terrors",
+            "Key": "ability_nurse_fear"
+          }
+        }
+      },
+      "CritDamageBonusPercent": {
+        "client_6793": 0.0,
+        "client_6801": -40.0
+      },
+      "LevelScaling": {
+        "client_6793": {
+          "BulletDamage": 0.42541,
+          "MaxHealth": 31.0,
+          "PowerIncreases": 1,
+          "TechPower": 1.1,
+          "LightMeleeDamage": 1.58,
+          "HeavyMeleeDamage": 3.6656,
+          "DPS": 4.0515,
+          "SustainedDPS": 2.2588
+        },
+        "client_6801": {
+          "BulletDamage": 0.37436,
+          "MaxHealth": 32.0,
+          "PowerIncreases": 1,
+          "TechPower": 1.1,
+          "LightMeleeDamage": 1.58,
+          "HeavyMeleeDamage": 3.6656,
+          "DPS": 0.98517,
+          "SustainedDPS": 0.6773
+        }
+      },
+      "MaxHealth": {
+        "client_6793": 780.0,
+        "client_6801": 730
+      },
+      "MaxMoveSpeed": {
+        "client_6793": 7.2,
+        "client_6801": 6.8
+      },
+      "SprintSpeed": {
+        "client_6793": 1.6,
+        "client_6801": 2.5
+      },
+      "Type": {
+        "client_6793": null,
+        "client_6801": "Marksman"
+      },
+      "Weapon": {
+        "client_6793": {
+          "BulletSpeed": 660.4,
+          "BulletDamage": 5.5,
+          "RoundsPerSecond": 9.5238,
+          "ClipSize": 27,
+          "ReloadTime": 2.25,
+          "ReloadMovespeed": 1.0,
+          "ReloadDelay": 0.0,
+          "ReloadSingle": false,
+          "FalloffStartRange": 18.0,
+          "FalloffEndRange": 55.0,
+          "FalloffStartScale": 1.0,
+          "FalloffEndScale": 0.1,
+          "FalloffBias": 0.5,
+          "BulletGravityScale": 0.8,
+          "BulletRadius": 0.1016,
+          "BulletsPerShot": 1,
+          "BulletsPerBurst": 1,
+          "BurstInterShotInterval": 0,
+          "ShootMoveSpeed": 0.75,
+          "HitOnceAcrossAllBullets": false,
+          "CanCrit": true,
+          "AmmoConsumedPerShot": 1,
+          "DPS": 52.381,
+          "SustainedDPS": 29.204
+        },
+        "client_6801": {
+          "BulletSpeed": 508.0,
+          "BulletDamage": 14.858,
+          "RoundsPerSecond": 2.6316,
+          "ClipSize": 11,
+          "ReloadTime": 1.9,
+          "ReloadMovespeed": 1.0,
+          "ReloadDelay": 0.0,
+          "ReloadSingle": false,
+          "FalloffStartRange": 19.99,
+          "FalloffEndRange": 57.51,
+          "FalloffStartScale": 1.0,
+          "FalloffEndScale": 0.1,
+          "FalloffBias": 0.5,
+          "BulletGravityScale": 0.0,
+          "BulletRadius": 0.254,
+          "BulletsPerShot": 1,
+          "BulletsPerBurst": 1,
+          "BurstInterShotInterval": 0,
+          "ShootMoveSpeed": 0.75,
+          "HitOnceAcrossAllBullets": false,
+          "CanCrit": true,
+          "AmmoConsumedPerShot": 1,
+          "ExplosionDamageScaleAtMaxRadius": 0.3,
+          "DPS": 39.1,
+          "SustainedDPS": 26.881,
+          "NameKey": "citadel_weapon_nurse_set",
+          "WeaponTypes": [
+            "Attribute_EWeaponAttribute_RapidFire",
+            "Attribute_EWeaponAttribute_LongRange"
+          ]
+        }
+      }
+    },
+    "placeholder_hero_data": {
+      "AbilityResourceMax": 0,
+      "AbilityResourceRegenPerSecond": 0,
+      "AirDashDistanceInMeters": 8.0,
+      "AirDashDuration": 0.47,
+      "AirDashSpeed": 17.0,
+      "BaseHealthRegen": 2.0,
+      "BaseWeaponDamageIncrease": 0,
+      "BoundAbilities": {},
+      "CritDamageBonusPercent": 0.0,
+      "CritDamageReceivedPercent": 0.0,
+      "CrouchSpeed": 4.75,
+      "GroundDashDistanceInMeters": 10.0,
+      "GroundDashDuration": 0.68,
+      "GroundDashSpeed": 14.7,
+      "HeavyMeleeDamage": 116,
+      "HeroBulletLifestealEffectiveness": 1.0,
+      "HeroSpiritLifestealEffectiveness": 1.0,
+      "InDevelopment": false,
+      "InHeroLabs": false,
+      "IsDisabled": false,
+      "IsRecommended": false,
+      "IsSelectable": true,
+      "LevelScaling": {
+        "BulletDamage": 0.42541,
+        "MaxHealth": 31.0,
+        "PowerIncreases": 1,
+        "TechPower": 1.1,
+        "LightMeleeDamage": 1.58,
+        "HeavyMeleeDamage": 3.6656,
+        "DPS": 4.0515,
+        "SustainedDPS": 2.2588
+      },
+      "LightMeleeDamage": 50,
+      "Lore": "hero_nurse_lore",
+      "MaxHealth": 780.0,
+      "MaxMoveSpeed": 7.2,
+      "MoveAcceleration": 4,
+      "Name": "Nurse Harrow",
+      "OOCHealthRegen": 0,
+      "Playstyle": "hero_nurse_playstyle",
+      "ProcBuildUpRateScale": 1,
+      "ReloadSpeed": 0,
+      "Role": "hero_nurse_role",
+      "SpiritScaling": {},
+      "SprintSpeed": 1.6,
+      "Stamina": 3,
+      "StaminaCooldown": 4.5000045000045,
+      "StaminaRegenPerSecond": 0.222222,
+      "TechDuration": 0,
+      "TechRange": 0,
+      "Type": null,
+      "Weapon": {
+        "BulletSpeed": 660.4,
+        "BulletDamage": 5.5,
+        "RoundsPerSecond": 9.5238,
+        "ClipSize": 27,
+        "ReloadTime": 2.25,
+        "ReloadMovespeed": 1.0,
+        "ReloadDelay": 0.0,
+        "ReloadSingle": false,
+        "FalloffStartRange": 18.0,
+        "FalloffEndRange": 55.0,
+        "FalloffStartScale": 1.0,
+        "FalloffEndScale": 0.1,
+        "FalloffBias": 0.5,
+        "BulletGravityScale": 0.8,
+        "BulletRadius": 0.1016,
+        "BulletsPerShot": 1,
+        "BulletsPerBurst": 1,
+        "BurstInterShotInterval": 0,
+        "ShootMoveSpeed": 0.75,
+        "HitOnceAcrossAllBullets": false,
+        "CanCrit": true,
+        "AmmoConsumedPerShot": 1,
+        "DPS": 52.381,
+        "SustainedDPS": 29.204
+      },
+      "WeaponPowerScale": 1
+    },
+    "pre_release_checkpoints": [
+      {
+        "client_version": 6793,
+        "source": "github.deadlock-data.gameplay.5b2911aa55e6"
+      },
+      {
+        "client_version": 6794,
+        "source": "github.deadlock-data.gameplay.1bf84519057d"
+      },
+      {
+        "client_version": 6795,
+        "source": "github.deadlock-data.gameplay.d0daefbd8aa9"
+      },
+      {
+        "client_version": 6796,
+        "source": "github.deadlock-data.gameplay.7ae7edbd88b0"
+      }
+    ]
+  },
+  "release_boundaries": {
+    "official_release_at": "2026-10-20T20:59:53Z",
+    "release_source": "steam.news.nurse-harrow-release.1846651706696737",
+    "pre_release_clients": [
+      6793,
+      6794,
+      6795,
+      6796
+    ],
+    "first_complete_candidate_client": 6801,
+    "first_complete_candidate_source_commit": "8788b74b81cf42ead8564cda307465f7a96a243b",
+    "first_complete_candidate_export_commit_at": "2026-10-20T21:09:11Z",
+    "first_complete_candidate_version_date": "Oct 20 2026",
+    "first_complete_candidate_version_time": "13:53:46",
+    "version_time_timezone": "not declared; do not compare the embedded time directly with the UTC announcement",
+    "release_day_configuration_pin": null,
+    "same_day_followup_clients": [
+      6802,
+      6803,
+      6805,
+      6806,
+      6807
+    ],
+    "same_day_followup_source": "github.deadlock-data.gameplay.4956969a852d",
+    "same_day_followup_note": "Nurse's hero data, four ability records/cards, supporting leech NPC, and 44 Nurse-related English localization keys are unchanged through client 6807. Clients 6802/6803 have the same selected JSON as 6801; client 6805's selected changes are limited to unrelated item data/cards and English localization.",
+    "steam_announcement_title": "Shh... This Won't Hurt a Bit."
+  },
+  "data_boundaries": [
+    "Valve's October 20 post establishes Nurse Harrow's availability and ability names; client 6801 supplies the first reviewed complete configuration after the post, not a verified exact launch-day state.",
+    "Clients 6793 through 6796 retain a selectable but incomplete Nurse placeholder with null Type and no bound abilities. Those provisional fields are comparison-only.",
+    "Nurse-specific generated fields and English descriptions are unchanged through client 6807. Later full-export changes at client 6805 affect unrelated item records and localization keys, not Nurse's selected hero/ability data.",
+    "The Steam announcement is not a complete numerical specification; generated client fields and localized descriptions are not independent runtime tests.",
+    "No October 20 raw changelog was found in the reviewed source history. No raw patch file or undocumented balance-change claim is created.",
+    "This is an October 20 dated hero configuration record, not a corpus-wide current snapshot or runtime verification."
+  ]
+}

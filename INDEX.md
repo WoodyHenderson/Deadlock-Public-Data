@@ -5,8 +5,8 @@ domain: meta
 topics: [routing, retrieval, navigation, entities]
 aliases: [entity index, keyword index]
 summary: Direct routes to the public snapshot's hero, ability, item, NPC, objective, and mechanics records.
-snapshot_id: deadlock-data-mixed-through-2026-10-16
-current_as_of: "2026-10-29"
+snapshot_id: deadlock-data-mixed-through-2026-10-20
+current_as_of: "2026-11-03"
 evidence_status: derived
 sources: []
 ---
@@ -21,8 +21,11 @@ configuration. Solomon's release availability is confirmed by Valve's October 9
 announcement; his selected client-6774 configuration snapshot is dated separately
 from release evidence. Violet's October 16 release availability is confirmed by Valve;
 her first reviewed complete configuration is client 6790, a post-release candidate
-and not an exact launch-day pin. Sinclair and Rat King use October 5/client 6753; the other 37
-baseline heroes and 173 item records retain client 6694 (September 16), except for
+and not an exact launch-day pin. Nurse Harrow's October 20 release is confirmed
+separately from her first reviewed complete post-release configuration, client 6801;
+that configuration is not an exact launch-day pin either. Sinclair and Rat King
+use October 5/client 6753; the other 37 baseline heroes and 173 item records retain
+client 6694 (September 16), except for
 Radiant Regeneration's separately dated client-6785 item record. The separate
 map-coordinate layer is dated October 6. City Never Sleeps map/corrupted-item
 research retains its pre-release cutoff, with the October 2 Broker toggle and
@@ -81,6 +84,7 @@ historical values as current facts.
 | Solomon, Setup Bishop, Kingside Knight, Rook Battery, Develop Queen | [Solomon](heroes/solomon/solomon.md); [October 9 release](patches/2026-10-09-solomon-release.md); [release snapshot](patches/snapshots/solomon-2026-10-09.md) |
 | Deadman Danny, Strix Salvo, Chimera Mk1, Jettison Fuel, Close The Deal | [Deadman Danny](heroes/deadman-danny/deadman-danny.md); [October 13 release](patches/2026-10-13-deadman-danny-release.md); [October 14 balance update](patches/2026-10-14-balance.md); [first-complete client-6782 snapshot](patches/snapshots/deadman-danny-2026-10-14.md) |
 | Violet release, Living Ink, Flow State, Still Life, Abstract Landscape | [Violet](heroes/violet/violet.md); [October 16 release](patches/2026-10-16-violet-release.md) |
+| Nurse Harrow release, Leech Therapy, Wretched Vapors, Healing Needles, Lurking Terrors | [Nurse Harrow](heroes/nurse-harrow/nurse-harrow.md); [October 20 release](patches/2026-10-20-nurse-harrow-release.md) |
 | Radiant Regeneration balance | [Per-item client-6785 record](items/radiant-regeneration/radiant-regeneration.md); [October 14 update](patches/2026-10-14-balance.md) |
 | Baba's Street Brawl Threadsap override | [Mode-specific configuration](data/street-brawl-ability-changes.yaml); [October 14 update](patches/2026-10-14-balance.md) |
 | October 14 patch note and history | [Applied changes and evidence boundaries](patches/2026-10-14-balance.md); [raw note](patches/raw/2026-10-14.txt); [archive policy](patches/README.md); [manifest](patches/manifest.yaml) |
@@ -117,6 +121,7 @@ holds exact fields. Names reflect the pinned roster, not a live-game check.
 | [Mina](heroes/mina/mina.md) | Rake; Sanguine Retreat; Love Bites; Nox Nostra |
 | [Mirage](heroes/mirage/mirage.md) | Fire Scarabs; Dust Devil; Djinn's Mark; Traveler |
 | [Mo & Krill](heroes/mo-and-krill/mo-and-krill.md) | Scorn; Burrow; Sand Blast; Combo |
+| [Nurse Harrow](heroes/nurse-harrow/nurse-harrow.md) | Leech Therapy; Wretched Vapors; Healing Needles; Lurking Terrors |
 | [Paige](heroes/paige/paige.md) | Bookwyrm; Plot Armor; Captivating Read; Rallying Charge |
 | [Paradox](heroes/paradox/paradox.md) | Pulse Grenade; Time Wall; Kinetic Carbine; Paradoxical Swap |
 | [Pocket](heroes/pocket/pocket.md) | Barrage; Flying Cloak; Enchanter's Satchel; Affliction |

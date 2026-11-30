@@ -5,8 +5,8 @@ domain: patches
 topics: [patches, history, balance, changelogs]
 aliases: [patch notes, patch history, changelogs, balance history]
 summary: Historical Deadlock patch changelogs for explicitly requested historical or change-tracking questions.
-snapshot_id: deadlock-patches-through-2026-10-16
-current_as_of: "2026-10-16"
+snapshot_id: deadlock-patches-through-2026-10-20
+current_as_of: "2026-10-20"
 evidence_status: source_verified
 sources:
   - github.deadlock-data.changelogs.raw.afc8e9c
@@ -26,6 +26,10 @@ sources:
   - github.deadlock-data.english.596ad0c74b26
   - github.deadlock-data.gameplay.5b2911aa55e6
   - steam.news.violet-release.1846651706683085
+  - github.deadlock-data.gameplay.8788b74b81cf
+  - github.deadlock-data.english.8788b74b81cf
+  - github.deadlock-data.gameplay.4956969a852d
+  - steam.news.nurse-harrow-release.1846651706696737
 ---
 
 # Historical Patch Changelogs
@@ -73,6 +77,12 @@ The [October 16 Violet release](2026-10-16-violet-release.md) records Valve's
 availability confirmation and the first reviewed complete post-release candidate
 at client 6790. Client 6793's selected JSON datasets are identical; neither is an
 exact launch-day configuration. No October 16 raw changelog is fabricated.
+
+The [October 20 Nurse Harrow release](2026-10-20-nurse-harrow-release.md) separates
+Valve's availability confirmation from client 6801, the first reviewed complete
+post-release configuration. Nurse-specific data is unchanged through reviewed
+client 6807; the earlier clients 6793–6796 contain incomplete placeholders. No
+October 20 raw changelog is fabricated.
 
 ## Retrieval policy
 
